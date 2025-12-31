@@ -1,0 +1,503 @@
+import Link from "next/link";
+
+export default function Home() {
+  return (
+    <main className="min-h-screen stars-bg">
+      {/* Floating WhatsApp Chat Button */}
+      <Link
+        href="https://wa.me/16263733963"
+        target="_blank"
+        className="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-[#162028] text-white px-4 py-3 rounded-full glow-border-strong floating hover:scale-105 transition-transform xl:font-semibold"
+      >
+        <span className="text-sm">¿Ocupas ayuda para dar el primer paso?</span>
+        <span className="bg-emerald-500 text-white text-xs px-2 py-1 rounded-full">
+          1 mensaje pendiente
+        </span>
+      </Link>
+
+      {/* Hero Section */}
+      <section className="pt-12 pb-16 px-4">
+        <div className="max-w-4xl mx-auto text-center">
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-[#5ae4ca] mb-8 leading-tight">
+            ¿CANSADO DE TRABAJAR DURO SIN VER RESULTADOS?
+          </h1>
+
+          <p className="text-lg md:text-xl text-white/90 mb-4">
+            La inteligencia artificial puede construir tu negocio mientras tú duermes
+          </p>
+
+          <p className="text-lg md:text-xl text-[#5ae4ca] mb-10">
+            Descubre cómo 5 minutos al día pueden generarte ingresos residuales de por vida
+          </p>
+
+          {/* Yellow CTA Card */}
+          <div className="max-w-xl mx-auto bg-[#162028]/90 glow-border-strong rounded-2xl p-6 mb-6">
+            <h2 className="text-xl md:text-2xl font-bold text-[#f5c643] mb-3">
+              GANA $26,265 MENSUALES CON UN SISTEMA 100% AUTOMATIZADO
+            </h2>
+            <p className="text-white/80">
+              Solo necesitas 3 personas para activar un sistema que trabaja 24/7 por ti
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Video Section 1 */}
+      <section className="py-12 px-4 bg-gradient-dark">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-2xl md:text-3xl font-bold text-[#5ae4ca] mb-4">
+            MIRA ESTE VIDEO DE 3 MINUTOS
+          </h2>
+          <div className="section-divider mb-8" />
+
+          <div className="relative aspect-video rounded-xl overflow-hidden glow-border">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/IBhOkKNunkc?si=onAxP2MA1x0t6M_z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </section>
+
+      {/* Problems Section */}
+      <section className="py-16 px-4" style={{ background: 'linear-gradient(180deg, #4a1a1a 0%, #0f1a20 100%)' }}>
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-2xl md:text-3xl font-bold text-[#f5c643] text-center mb-10">
+            ¿TE SUENAN FAMILIARES ESTOS PROBLEMAS?
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            {/* Problem Card 1 */}
+            <div className="bg-[#162028] glow-border rounded-xl p-6 card-hover">
+              <h3 className="text-[#f5c643] font-bold text-lg mb-3">TIEMPO PERDIDO</h3>
+              <p className="text-white/80 text-sm">
+                Inviertes horas en redes sociales sin ver conversiones reales
+              </p>
+            </div>
+
+            {/* Problem Card 2 */}
+            <div className="bg-[#162028] glow-border rounded-xl p-6 card-hover">
+              <h3 className="text-[#f5c643] font-bold text-lg mb-3">DINERO ESTANCADO</h3>
+              <p className="text-white/80 text-sm">
+                Gastas en publicidad sin retorno medible de inversión
+              </p>
+            </div>
+
+            {/* Problem Card 3 */}
+            <div className="bg-[#162028] glow-border rounded-xl p-6 card-hover">
+              <h3 className="text-[#f5c643] font-bold text-lg mb-3">FRUSTRACIÓN CONSTANTE</h3>
+              <p className="text-white/80 text-sm">
+                Prospectos que dicen &ldquo;sí&rdquo; pero nunca toman acción
+              </p>
+            </div>
+          </div>
+
+          <div className="max-w-xs mx-auto md:mx-0">
+            <div className="bg-[#162028] glow-border rounded-xl p-6 card-hover">
+              <h3 className="text-[#f5c643] font-bold text-lg mb-3">CÍRCULO VICIOSO</h3>
+              <p className="text-white/80 text-sm">
+                Trabajas mucho para ganar poco, mes tras mes
+              </p>
+            </div>
+          </div>
+
+          <p className="text-center mt-8">
+            <span className="text-white font-bold">No eres el único:</span>{" "}
+            <span className="text-[#f5c643]">
+              El 97% de los emprendedores fracasa porque intenta hacerlo todo manualmente
+            </span>
+          </p>
+        </div>
+      </section>
+
+      {/* Emily Section */}
+      <section className="py-16 px-4 bg-gradient-dark">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-2xl md:text-3xl font-bold text-[#5ae4ca] mb-4">
+            CONOCE A EMILY - TU ASISTENTE DE IA 24/7
+          </h2>
+          <div className="section-divider mb-8" />
+
+          <div className="relative aspect-video rounded-xl overflow-hidden glow-border">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/A8bGvBjWgkw?si=l9BvGxxmMvAyh0j1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* What Emily Does Section */}
+      <section className="py-16 px-4 bg-gradient-teal">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-2xl md:text-3xl font-bold text-[#5ae4ca] text-center mb-10">
+            LO QUE EMILY HARÁ POR TI
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="bg-[#162028] glow-border rounded-xl p-6 card-hover">
+              <h3 className="text-[#5ae4ca] font-bold text-lg mb-3">EXPLICA DE FORMA SENCILLA</h3>
+              <p className="text-white/80 text-sm">
+                Explica la línea descendente viral con IA en un lenguaje claro y fácil de entender
+              </p>
+            </div>
+
+            <div className="bg-[#162028] glow-border rounded-xl p-6 card-hover">
+              <h3 className="text-[#5ae4ca] font-bold text-lg mb-3">DESGLOSA LA MATRIZ 3×8</h3>
+              <p className="text-white/80 text-sm">
+                Descompone la estructura de compensación para que los prospectos la entiendan al instante
+              </p>
+            </div>
+
+            <div className="bg-[#162028] glow-border rounded-xl p-6 card-hover">
+              <h3 className="text-[#5ae4ca] font-bold text-lg mb-3">SUPERA OBJECIONES</h3>
+              <p className="text-white/80 text-sm">
+                Anticipa y responde a las dudas comunes antes de que la gente las pregunte
+              </p>
+            </div>
+
+            <div className="bg-[#162028] glow-border rounded-xl p-6 card-hover">
+              <h3 className="text-[#5ae4ca] font-bold text-lg mb-3">GUÍA EL REGISTRO AUTOMÁTICO</h3>
+              <p className="text-white/80 text-sm">
+                Guía paso a paso a los prospectos para que se unan a tu equipo automáticamente
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Payment Plan Section */}
+      <section className="py-16 px-4 bg-gradient-dark">
+        <div className="max-w-5xl mx-auto">
+          <div className="glow-border-strong rounded-2xl p-8">
+            <h2 className="text-2xl md:text-3xl font-bold text-[#f5c643] text-center mb-4">
+              PLAN DE PAGO MENSUAL - PROYECCIÓN REAL
+            </h2>
+            <p className="text-[#5ae4ca] text-center font-medium mb-10">
+              Base: 3 directos iniciales + duplicación semanal automática
+            </p>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {/* Week 1 */}
+              <div className="bg-[#162028] glow-border-yellow rounded-xl p-6">
+                <div className="flex justify-between items-start mb-4">
+                  <span className="bg-[#f5c643]/20 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    SEMANA 1
+                  </span>
+                  <span className="text-[#5ae4ca] text-2xl font-bold">$30</span>
+                </div>
+                <p className="text-white/80 text-sm mb-2">
+                  <span className="font-bold">Lo que logras:</span> 3 directos personales
+                </p>
+                <p className="text-white/80 text-sm mb-2">
+                  <span className="font-bold">Cálculo:</span> $10 × 3 personas = $30
+                </p>
+                <p className="text-white/80 text-sm">
+                  <span className="font-bold">Resultado:</span> Tu membresía ya se pagó sola
+                </p>
+              </div>
+
+              {/* Week 2 */}
+              <div className="bg-[#162028] glow-border-yellow rounded-xl p-6">
+                <div className="flex justify-between items-start mb-4">
+                  <span className="bg-[#f5c643]/20 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    SEMANA 2
+                  </span>
+                  <span className="text-[#5ae4ca] text-2xl font-bold">$18</span>
+                </div>
+                <p className="text-white/80 text-sm mb-2">
+                  <span className="font-bold">Lo que logras:</span> Las 3 personas invitan a 3 cada una
+                </p>
+                <p className="text-white/80 text-sm">
+                  <span className="font-bold">Cálculo:</span> $2 × 9 personas = $18
+                </p>
+              </div>
+
+              {/* Week 3 */}
+              <div className="bg-[#162028] glow-border-yellow rounded-xl p-6">
+                <div className="flex justify-between items-start mb-4">
+                  <span className="bg-[#f5c643]/20 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    SEMANA 3
+                  </span>
+                  <span className="text-[#5ae4ca] text-2xl font-bold">$54</span>
+                </div>
+                <p className="text-white/80 text-sm mb-2">
+                  <span className="font-bold">Lo que logras:</span> Duplicación del nivel anterior
+                </p>
+                <p className="text-white/80 text-sm">
+                  <span className="font-bold">Cálculo:</span> $2 × 27 personas = $54
+                </p>
+              </div>
+
+              {/* Week 4 */}
+              <div className="bg-[#162028] glow-border-yellow rounded-xl p-6">
+                <div className="flex justify-between items-start mb-4">
+                  <span className="bg-[#f5c643]/20 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    SEMANA 4
+                  </span>
+                  <span className="text-[#5ae4ca] text-2xl font-bold">$162</span>
+                </div>
+                <p className="text-white/80 text-sm mb-2">
+                  <span className="font-bold">Lo que logras:</span> Exponencialidad en acción
+                </p>
+                <p className="text-white/80 text-sm">
+                  <span className="font-bold">Cálculo:</span> $2 × 81 personas = $162
+                </p>
+              </div>
+
+              {/* Week 5 */}
+              <div className="bg-[#162028] glow-border-yellow rounded-xl p-6">
+                <div className="flex justify-between items-start mb-4">
+                  <span className="bg-[#f5c643]/20 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    SEMANA 5
+                  </span>
+                  <span className="text-[#5ae4ca] text-2xl font-bold">$486</span>
+                </div>
+                <p className="text-white/80 text-sm">
+                  <span className="font-bold">Cálculo:</span> $2 × 243 personas = $486
+                </p>
+              </div>
+
+              {/* Week 6 */}
+              <div className="bg-[#162028] glow-border-yellow rounded-xl p-6">
+                <div className="flex justify-between items-start mb-4">
+                  <span className="bg-[#f5c643]/20 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    SEMANA 6
+                  </span>
+                  <span className="text-[#5ae4ca] text-2xl font-bold">$1,458</span>
+                </div>
+                <p className="text-white/80 text-sm">
+                  <span className="font-bold">Cálculo:</span> $2 × 729 personas = $1,458
+                </p>
+              </div>
+            </div>
+
+            {/* Week 7 - Full Width */}
+            <div className="mt-6 max-w-md">
+              <div className="bg-[#162028] glow-border-yellow rounded-xl p-6">
+                <div className="flex justify-between items-start mb-4">
+                  <span className="bg-[#f5c643]/20 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    SEMANA 7
+                  </span>
+                  <span className="text-[#5ae4ca] text-2xl font-bold">$4,374</span>
+                </div>
+                <p className="text-white/80 text-sm mb-2">
+                  <span className="font-bold">Cálculo:</span> $2 × 2,187 personas = $4,374
+                </p>
+                <p className="text-white/80 text-sm font-bold">Niveles 1-7 completos</p>
+              </div>
+            </div>
+
+            {/* Total First Month */}
+            <div className="mt-10 bg-[#1a3030] glow-border-strong rounded-xl p-8 text-center">
+              <h3 className="text-[#5ae4ca] font-bold text-xl mb-4">
+                TOTAL PRIMER MES (Niveles 1-7)
+              </h3>
+              <p className="text-[#5ae4ca] text-5xl md:text-6xl font-bold mb-6">
+                $6,582 / mes
+              </p>
+              <p className="text-white/80 mb-2">
+                <span className="font-bold">Logro:</span> Matriz completa sin referidos personales adicionales
+              </p>
+              <p className="text-white/80">
+                <span className="font-bold">Ventaja:</span> Ingresos residuales garantizados
+              </p>
+            </div>
+
+            {/* Level 8 Bonus */}
+            <div className="mt-10 bg-[#1a3030] glow-border rounded-xl p-8">
+              <h3 className="text-[#f5c643] font-bold text-xl text-center mb-6">
+                NIVEL 8 - BONO ESPECIAL
+              </h3>
+              <div className="bg-[#162028]/50 rounded-xl p-4 mb-6">
+                <p className="text-white text-center">
+                  <span className="font-bold">Requisito único:</span> Que el sistema te genere 3 directos personales adicionales
+                </p>
+                <p className="text-[#5ae4ca] text-center italic text-sm mt-2">
+                  (Sucede automáticamente cuando tu red crece)
+                </p>
+              </div>
+
+              <div className="max-w-md mx-auto bg-[#162028] rounded-xl p-6">
+                <div className="flex justify-between items-start mb-4">
+                  <span className="bg-[#f5c643]/20 text-white px-4 py-2 rounded-full text-sm font-bold">
+                    SEMANA 8+
+                  </span>
+                  <span className="text-[#5ae4ca] text-2xl font-bold">$19,683</span>
+                </div>
+                <p className="text-white/80 text-sm mb-2">
+                  <span className="font-bold">Cálculo:</span> $3 × 6,561 personas = $19,683
+                </p>
+                <p className="text-white/80 text-sm font-bold">Nivel 8 activado automáticamente</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Total Income Section */}
+      <section className="py-16 px-4">
+        <div className="max-w-3xl mx-auto">
+          <div className="bg-[#7dd3c0] rounded-2xl p-10 text-center">
+            <h2 className="text-2xl md:text-3xl font-bold text-[#0a1015] mb-6">
+              INGRESO MENSUAL TOTAL CON MATRIZ COMPLETA
+            </h2>
+            <p className="text-[#0a1015] text-5xl md:text-7xl font-bold mb-6">
+              $26,265 / MES
+            </p>
+            <p className="text-[#0a1015]/80 mb-2">
+              <span className="font-bold">Desglose:</span> $6,582 (Niveles 1-7) + $19,683 (Nivel 8) = $26,265
+            </p>
+            <p className="text-[#0a1015]/80 font-medium">
+              Sistema 100% automatizado trabajando por ti 24/7
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ Section */}
+      <section className="py-16 px-4 bg-gradient-teal">
+        <div className="max-w-3xl mx-auto text-center">
+          <h2 className="text-2xl md:text-3xl font-bold text-[#5ae4ca] mb-4">
+            ¿TIENES MÁS PREGUNTAS?
+          </h2>
+          <div className="section-divider mb-8" />
+          <p className="text-white/80 mb-8">
+            Consulta nuestra sección completa de Preguntas Frecuentes
+          </p>
+          <Link
+            href="https://qnaviraldownline.vercel.app/"
+            target="_blank"
+            className="inline-block bg-[#1a3030] hover:bg-[#1f3838] text-[#5ae4ca] font-bold px-8 py-4 rounded-xl glow-border transition-all"
+          >
+            IR A PREGUNTAS FRECUENTES (FAQ)
+          </Link>
+          <p className="text-white/60 text-sm italic mt-4">
+            Serás dirigido a nuestra página oficial de FAQ
+          </p>
+        </div>
+      </section>
+
+      {/* Final CTA Section */}
+      <section className="py-16 px-4 bg-gradient-dark">
+        <div className="max-w-4xl mx-auto">
+          <div className="glow-border-strong rounded-2xl p-8 md:p-12">
+            <h2 className="text-2xl md:text-4xl font-bold text-[#f5c643] text-center mb-6">
+              TU VIDA CAMBIA HOY O NUNCA
+            </h2>
+            <p className="text-white/80 text-center text-lg mb-10">
+              No es otra promesa vacía. Es un sistema probado que está generando resultados reales ahora mismo
+            </p>
+
+            <div className="bg-[#162028]/70 rounded-xl p-8 mb-10">
+              <h3 className="text-[#5ae4ca] font-bold text-xl text-center mb-6">
+                LO QUE OBTIENES INMEDIATAMENTE:
+              </h3>
+              <ul className="space-y-4 max-w-xl mx-auto">
+                <li className="flex items-start gap-3">
+                  <span className="text-[#5ae4ca]">•</span>
+                  <span>
+                    <span className="font-bold">Acceso inmediato</span> a Emily, tu asistente de IA 24/7
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-[#5ae4ca]">•</span>
+                  <span>
+                    <span className="font-bold">Prueba GRATIS de 7 días</span> - Sin tarjeta de crédito requerida
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-[#5ae4ca]">•</span>
+                  <span>
+                    <span className="font-bold">Posicionamiento automático</span> en la matriz 3×8 desde el día 1
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-[#5ae4ca]">•</span>
+                  <span>
+                    <span className="font-bold">Capacitación completa</span> sobre cómo maximizar el sistema
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <span className="text-[#5ae4ca]">•</span>
+                  <span>
+                    <span className="font-bold">Soporte personalizado</span> para tus primeras semanas
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            {/* CTA Button */}
+            <div className="text-center">
+              <Link
+                href="https://aiviraldownline.com/sales.php?id=adandeloera"
+                target="_blank"
+                className="inline-block bg-[#f5c643] hover:bg-[#e5b633] text-[#0a1015] font-bold text-xl md:text-2xl px-10 py-5 rounded-full shadow-lg hover:shadow-xl transition-all transform hover:scale-105"
+              >
+                ¡QUIERO MI PRUEBA GRATIS!
+              </Link>
+              <p className="text-[#5ae4ca] mt-6 italic">
+                Sin riesgo • Sin compromiso • Sin excusas
+              </p>
+              <p className="text-white/60 text-sm mt-4">
+                Únete a las 2,347+ personas que ya activaron su sistema automatizado
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="py-16 px-4 border-t border-white/10">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-10">
+            <h3 className="text-3xl font-bold text-[#5ae4ca] mb-4">Fraccion x Accion AI Viraljoin</h3>
+            <p className="text-white/60">
+              Automatiza tu crecimiento con IA • © 2025 Todos los derechos reservados
+            </p>
+          </div>
+
+          <div className="border-t border-white/10 pt-10">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+              <div>
+                <h4 className="text-[#5ae4ca] font-bold mb-4">Recursos</h4>
+                <Link
+                  href="https://qnaviraldownline.vercel.app/"
+                  target="_blank"
+                  className="text-white/80 hover:text-white transition-colors"
+                >
+                  Preguntas Frecuentes
+                </Link>
+              </div>
+
+              <div>
+                <h4 className="text-[#5ae4ca] font-bold mb-4">Contacto</h4>
+                <div className="bg-[#162028] glow-border rounded-xl p-6">
+                  <h5 className="text-[#5ae4ca] font-medium text-center mb-4">
+                    ¿Tienes dudas antes de comenzar?
+                  </h5>
+                  <div className="text-center space-y-2">
+                    <Link
+                      href="mailto:fraccionxaccion@gmail.com"
+                      className="block text-[#5ae4ca] hover:underline"
+                    >
+                      jobsfraccionxaccion@gmail.com
+                    </Link>
+                    <p className="text-white/80">(626) 373-3963</p>
+                    <p className="text-white/60 text-sm mt-4">
+                      Respondemos en menos de 24 horas
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="border-t border-white/10 mt-10 pt-8 text-center">
+            <p className="text-white/50 text-sm mb-2">
+              Este sitio es una herramienta de automatización personal. Los resultados individuales pueden variar.
+            </p>
+            <p className="text-white/40 text-xs">
+              v3.0 • Estructura Persuasiva Completa
+            </p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  );
+}
